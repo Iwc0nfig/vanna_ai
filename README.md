@@ -289,8 +289,4 @@ To point this project at a different SQL Server database:
   - If you expose this publicly, add auth (API keys, JWT, proxies, etc.).  
 - Agent memory is in-process and for demo purposes only.
 
-## License
 
-Add your preferred license for this project (e.g. MIT) and update this section.
-
-If you find this useful, feel free to ⭐ the repo or open issues/PRs with improvements.
