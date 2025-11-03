@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+openai
+sqlalchemy
+pyodbc
+pydantic
+pandas
+plotly
+websocket-client
+requests
+python-dotenv
